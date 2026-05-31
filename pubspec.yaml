@@ -1,0 +1,42 @@
+name: tixo
+description: Tixo — Tic-Tac-Toe Game for Kids and Adults. Solo, Duel, and Tournament modes.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.2
+  shared_preferences: ^2.2.3
+  flutter_animate: ^4.5.0
+  google_fonts: ^6.2.1
+  package_info_plus: ^8.0.0
+  in_app_purchase: ^3.2.0        # Google Play Billing (feature unlock IAP)
+  google_mobile_ads: ^5.1.0      # AdMob (interstitial ads + child-directed)
+  audioplayers: ^6.1.0           # Sound effects (WAV playback)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_native_splash: ^2.4.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/sounds/
+
+# ── Native Splash Screen ─────────────────────────────────────────────────────
+# Run: flutter pub run flutter_native_splash:create
+flutter_native_splash:
+  color: "#120C24"           # matches AppColors.bg (deep indigo-black)
+  image: assets/images/logo.png
+  android_12:
+    color: "#120C24"
+    image: assets/images/logo.png
+  web: false

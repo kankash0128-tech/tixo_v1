@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Adaptive icon foreground for Tixo.
+  Canvas is 108dp × 108dp. The safe zone (never clipped) is the central 72dp × 72dp.
+  We render the TIXO wordmark + X/O marks within the safe zone.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer glow ring (decorative, can clip) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF6B00"
+        android:strokeWidth="1.2"
+        android:pathData="M54,18 A36,36 0 1,1 53.99,18 Z" />
+
+    <!-- TIXO text — "T" -->
+    <path
+        android:fillColor="#FF8C00"
+        android:pathData="
+          M30,42 L30,38 L42,38 L42,42 L38,42 L38,56 L34,56 L34,42 Z" />
+
+    <!-- "I" -->
+    <path
+        android:fillColor="#FF8C00"
+        android:pathData="M44,38 L48,38 L48,56 L44,56 Z" />
+
+    <!-- "X" -->
+    <path
+        android:fillColor="#FFA500"
+        android:pathData="
+          M50,38 L54,44 L58,38 L62,38 L56,47 L62,56 L58,56 L54,50 L50,56 L46,56 L52,47 L46,38 Z"
+        android:strokeWidth="0" />
+
+    <!-- "O" -->
+    <path
+        android:fillColor="#FF6B00"
+        android:pathData="M64,47 A8,9 0 1,1 63.99,47 Z"
+        android:strokeColor="#FF6B00"
+        android:strokeWidth="0" />
+    <path
+        android:fillColor="#1A1A2E"
+        android:pathData="M64,47 A4.5,5.5 0 1,1 63.99,47 Z" />
+
+    <!-- X mark — bottom left decoration -->
+    <path
+        android:fillColor="#FF6B0066"
+        android:strokeWidth="0"
+        android:pathData="M22,64 L26,60 L28,62 L24,66 L28,70 L26,72 L22,68 L18,72 L16,70 L20,66 L16,62 L18,60 Z" />
+
+    <!-- O mark — bottom right decoration -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF6B0066"
+        android:strokeWidth="2.5"
+        android:pathData="M86,66 A7,7 0 1,1 85.99,66 Z" />
+
+</vector>

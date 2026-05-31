@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<!-- ── App identity ─────────────────────────────────────────────────── -->
+		<key>CFBundleDevelopmentRegion</key>
+		<string>$(DEVELOPMENT_LANGUAGE)</string>
+		<key>CFBundleDisplayName</key>
+		<string>Tixo</string>
+		<key>CFBundleExecutable</key>
+		<string>$(EXECUTABLE_NAME)</string>
+		<key>CFBundleIdentifier</key>
+		<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+		<key>CFBundleInfoDictionaryVersion</key>
+		<string>6.0</string>
+		<key>CFBundleName</key>
+		<string>Tixo</string>
+		<key>CFBundlePackageType</key>
+		<string>APPL</string>
+		<key>CFBundleShortVersionString</key>
+		<string>$(FLUTTER_BUILD_NAME)</string>
+		<key>CFBundleSignature</key>
+		<string>????</string>
+		<key>CFBundleVersion</key>
+		<string>$(FLUTTER_BUILD_NUMBER)</string>
+		<!-- ── Platform ──────────────────────────────────────────────────────── -->
+		<key>LSRequiresIPhoneOS</key>
+		<true/>
+		<key>MinimumOSVersion</key>
+		<string>14.0</string>
+		<!-- ── UI ─────────────────────────────────────────────────────────────── -->
+		<key>UILaunchStoryboardName</key>
+		<string>LaunchScreen</string>
+		<key>UIMainStoryboardFile</key>
+		<string>Main</string>
+		<!-- Portrait-only (both iPhone and iPad) -->
+		<key>UISupportedInterfaceOrientations</key>
+		<array>
+			<string>UIInterfaceOrientationPortrait</string>
+		</array>
+		<key>UISupportedInterfaceOrientations~ipad</key>
+		<array>
+			<string>UIInterfaceOrientationPortrait</string>
+			<string>UIInterfaceOrientationPortraitUpsideDown</string>
+		</array>
+		<key>UIStatusBarHidden</key>
+		<false/>
+		<key>UIViewControllerBasedStatusBarAppearance</key>
+		<false/>
+		<!-- Enables ProMotion (120 Hz) display support -->
+		<key>CADisableMinimumFrameDurationOnPhone</key>
+		<true/>
+		<!-- Enables keyboard / game controller input on iPad -->
+		<key>UIApplicationSupportsIndirectInputEvents</key>
+		<true/>
+		<!-- ── Privacy — NO data collected or tracked ─────────────────────────── -->
+		<!-- Tixo is a fully offline game. No network calls, no analytics,        -->
+		<!-- no personal data collected. Set "Data Not Collected" in              -->
+		<!-- App Store Connect > App Privacy.                                     -->
+		<key>NSAppTransportSecurity</key>
+		<dict>
+			<!-- All-HTTPS enforcement; no arbitrary loads needed for offline app -->
+			<key>NSAllowsArbitraryLoads</key>
+			<false/>
+		</dict>
+		<!-- ── Accessibility ──────────────────────────────────────────────────── -->
+		<!-- Haptic feedback description (no permission needed, just informational) -->
+		<key>NSHapticFeedbackUsageDescription</key>
+		<string>Tixo uses haptic feedback to enhance the game experience.</string>
+		<!-- ── App Store metadata (informational, not enforced at runtime) ───── -->
+		<key>LSApplicationQueriesSchemes</key>
+		<array/>
+	</dict>
+</plist>
