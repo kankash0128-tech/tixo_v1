@@ -50,10 +50,6 @@ class SoundService extends ChangeNotifier {
   Future<void> init() async {
     final prefs = await SharedPreferences.getInstance();
     _enabled = prefs.getBool(_kPrefSound) ?? true;
-
-    // Set players to low-latency mode
-    await _sfx.setPlayerMode(PlayerMode.lowLatency);
-    await _uiPlayer.setPlayerMode(PlayerMode.lowLatency);
   }
 
   // ── Toggle ─────────────────────────────────────────────────────────────────
